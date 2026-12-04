@@ -255,3 +255,11 @@ details p { margin-block:14px 8px; padding-right:16px; }
 
 .roadmap-list .roadmap-complete { background:#eef6f0; }
 .roadmap-status { display:inline-flex; align-items:center; gap:6px; margin-bottom:10px; padding:3px 10px; border-radius:999px; background:#dceee2; color:#215739; font-size:13px; font-weight:700; }
+
+/* Current planning tools: a distinct screen alongside concise feature copy. */
+.options-showcase { display:grid; grid-template-columns:1fr 1fr; gap:64px; align-items:center; }
+.options-showcase figure { width:320px; max-width:100%; margin:0 auto; }
+.options-showcase figcaption { text-align:center; font-size:12px; color:var(--muted); }
+@media(max-width:700px) { .options-showcase { grid-template-columns:1fr; gap:28px; } }
+
+.site-header .brand img { width:42px; height:42px; flex-shrink:0; }
